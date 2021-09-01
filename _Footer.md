@@ -1,0 +1,1 @@
+![TEC](https://capacitacion.centrocoyol.com/wp-content/uploads/2018/08/logoSuperior.png)
