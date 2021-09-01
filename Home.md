@@ -10,4 +10,4 @@ Desde aquí podrás acceder a la diferentes parte que te llevarán a la document
 
 [Estructuras de Datos Desarrollados](https://github.com/Kendall2300/Proyecto_1_Crazy_Break_Out/wiki/Estructuras-de-datos-desarrolladas)
 
-[Jira](https://administraciondproyectos.atlassian.net/jira/software/projects/PC/settings/boards/2/columns)
+[Jira](https://administraciondproyectos.atlassian.net/jira/software/projects/PC/boards/2)
