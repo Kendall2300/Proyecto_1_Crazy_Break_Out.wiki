@@ -1,6 +1,6 @@
 # Problema
 
-Se desea crear una versión especial del juego "Breakout" el cual fue desarrollado por Steve Wozniak en el año 1976. Dicho juego consiste en una barra ubicada en la parte inferior de la pantalla, la cual es controlada por el jugador, con la inteción de no dejar que la bola de color blanco salga por la parte inferior de la pantalla; cuando la bola hace contacto con la barra, la bola rebota dándole diferente ángulo y velocidad.
+Se desea crear una versión especial del juego "Breakout" que fue desarrollado por Steve Wozniak en el año 1976. Dicho juego consiste en una barra ubicada en la parte inferior de la pantalla, la cual es controlada por el jugador, con la inteción de no dejar que la bola de color blanco salga por la parte inferior de la pantalla; cuando la bola hace contacto con la barra, la bola rebota dándole diferente ángulo y velocidad.
   
 El objetivo es que la bola haga contacto con los bloques que se encuentran en la parte superior de la pantalla para de esta forma destruirlos, conforme se destruyen los bloques se suman puntos, el color del bloque determina la puntuación que se obtiene. 
 
