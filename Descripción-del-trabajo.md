@@ -20,7 +20,7 @@ La comunicación se realizará mediante la forma de cliente-servidor para ello s
 encuentra en profundidad 2 está no destruye el primer, ni el segundo bloque que toca, si no el 
 tercero. Estos bloques aparecen en lugares y cantidades aleatorias.
 
-#### Sorpresas
+### Sorpresas
 Aunque se pueden considerar bloques los vamos a tratar y enunciar por aparte como una funcionalidad diferente. Estas se basan en:
 1. Aumentar velocidad de la bola.
 2. Disminuir la velocidad de la bola.
