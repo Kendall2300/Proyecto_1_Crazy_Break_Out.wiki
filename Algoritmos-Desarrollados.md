@@ -1,1 +1,11 @@
-![Estamos trabajando en ello](https://i2.wp.com/evalparticipativa.net/wp-content/uploads/2020/06/43629498_1678098508968761_4966370374850707456_n.jpg?resize=570%2C380&ssl=1)
+## Patrones de Diseño
+
+#### **_State_**:
+Para este proyecto hemos aprovechado este patrón de diseño para manejar los diferentes menús que existen dentro del poryecto. De esta forma podemos llamar los diferentes menus que exiten dentro del proyecto.
+Por lo que se crearon los siguientes estados: 
+* Menu
+* Creditos
+* Juego
+
+#### **_Observer_**:
+Durante la ejecución del proyecto hay una clase que se encarga de estar observando lo que ocurre con el código y la información que recibe el servidor desde el cliente. De esta forma las acciones ejecutadas por el usuario son interpretadas y luego aplicadas como un comando a la hora de jugar.
