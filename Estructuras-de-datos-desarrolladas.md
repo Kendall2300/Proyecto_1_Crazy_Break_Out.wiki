@@ -1,1 +1,5 @@
-![Estamos trabajando en ello](https://i2.wp.com/evalparticipativa.net/wp-content/uploads/2020/06/43629498_1678098508968761_4966370374850707456_n.jpg?resize=570%2C380&ssl=1)
+### Arrays
+Para este proyecto se han utilizado las conocidas listas(array) de elementos, en este caso dentro de estas se guardan la cantidad de bloques que existen por nivel, aunque utilizamos una variación de las listas puesto que las trabajamos utilizando la librería "Vector", de esta forma no necesitamos especificar un tamaño de lista para el nivel uno y se puede realizar un aumento de bloques según se ganen los niveles reutilizando la misma lista original.
+
+### Struct
+Durante el desarrollo del trabajo se aprovechó el uso de las estructuras, la mayoría de estas son parte de los parámetros que reciben los estados del juego. De esta forma se pueden aprovechar de mejor manera los recursos aprovechados por el dispositivo para de esta forma aprovechar la estructura original y solo cambiar los valores que existen dentro de ella.
