@@ -1,1 +1,1 @@
-![Estamos trabajando en ello](https://i2.wp.com/evalparticipativa.net/wp-content/uploads/2020/06/43629498_1678098508968761_4966370374850707456_n.jpg?resize=570%2C380&ssl=1)
+![Diagrama](https://media.discordapp.net/attachments/779007693011681333/889324363961213018/CrazyBreakout.png?width=550&height=499)
