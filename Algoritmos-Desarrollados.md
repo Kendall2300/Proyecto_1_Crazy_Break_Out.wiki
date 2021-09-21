@@ -1,5 +1,5 @@
 #### **_State_**
-Para este proyecto hemos aprovechado este patrón de diseño para manejar los diferentes menús que existen dentro del poryecto. De esta forma podemos llamar los diferentes menus que exiten dentro del proyecto.
+Para este proyecto hemos aprovechado este patrón de diseño para manejar los diferentes menús que existen dentro del juego y así llamar los diferentes menus que existen.
 Por lo que se crearon los siguientes estados: 
 * Menu
 * Creditos
