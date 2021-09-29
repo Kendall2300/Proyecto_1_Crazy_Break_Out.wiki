@@ -3,3 +3,6 @@ Para este proyecto se han utilizado las conocidas listas(array) de elementos, en
 
 ### Struct
 Durante el desarrollo del trabajo se aprovechó el uso de las estructuras, la mayoría de estas son parte de los parámetros que reciben los estados del juego. De esta forma se pueden aprovechar de mejor manera los recursos aprovechados por el dispositivo para de esta forma aprovechar la estructura original y solo cambiar los valores que existen dentro de ella.
+
+### Enum
+Para este proyecto se han utilizado los Enums para manejar diferentes tipos de datos, un caso donde utilizamos este tipo de estructura es cuando definimos la altura y ancho de diferentes componentes, uno de estos componentes puede ser por ejemplo el "paddle" o "barra".
