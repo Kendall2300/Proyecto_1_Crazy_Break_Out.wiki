@@ -1,4 +1,4 @@
 # Diagrama
 
 
-![Diagrama](https://discord.com/channels/779007693011681330/779007693011681333/892563714807590973)
+![Diagrama](https://media.discordapp.net/attachments/779007693011681333/892564074565607495/CrazyBreakout.png?width=406&height=498)
