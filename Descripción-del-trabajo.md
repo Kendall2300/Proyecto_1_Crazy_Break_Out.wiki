@@ -12,9 +12,9 @@ Se desean implementar las siguientes funciones específicas y algunas diferencia
 La comunicación se realizará mediante la forma de cliente-servidor para ello se utilizarán sockets. La conexión del cliente con el servidor se realiza indicando la IP y el puerto del servidor, además se debe ingresar un "Username". La lógica del juego estará en el servidor y el cliente es simplemente el despliegue para que el usuario pueda interactuar con el.
 
 ### Bloques
-1. Comunes: Estos bloques de color (inserte color aquí) suman 10 puntos al contador.
-2. Dobles: Estos bloques de color (inserte color aquí) suman 15 puntos al contador.
-3. Triples: Estos bloques de color (inserte color aquí) suman 20 puntos al contador.
+1. Comunes: Estos bloques de color cyan suman 10 puntos al contador.
+2. Dobles: Estos bloques de color azul suman 15 puntos al contador.
+3. Triples: Estos bloques de color azul oscuro suman 20 puntos al contador.
 4. Internos: Estos bloques de color (inserte color aquí) aportan 30 puntos siempre y cuando se destruyan con la bola en modo profundidad.
 5. Profundos: Estos bloques de color (inserte color aquí) no aportan puntos y no se destruyen; cuando se golpean con la bola se obtiene un nivel de profundidad, esta funcionalidad es acumulable. Cuando se activa el modo profundidad en la bola se salta bloques, de esta forma si la bola blanca se 
 encuentra en profundidad 2 esta no destruye el primer, ni el segundo bloque que toca, si no el tercero. Estos bloques aparecen en lugares y cantidades aleatorias.
