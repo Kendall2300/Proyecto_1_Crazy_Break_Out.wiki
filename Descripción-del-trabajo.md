@@ -15,12 +15,12 @@ La comunicación se realizará mediante la forma de cliente-servidor para ello s
 1. Comunes: Estos bloques de color cyan suman 10 puntos al contador.
 2. Dobles: Estos bloques de color azul suman 15 puntos al contador.
 3. Triples: Estos bloques de color azul oscuro suman 20 puntos al contador.
-4. Internos: Estos bloques de color (inserte color aquí) aportan 30 puntos siempre y cuando se destruyan con la bola en modo profundidad.
-5. Profundos: Estos bloques de color (inserte color aquí) no aportan puntos y no se destruyen; cuando se golpean con la bola se obtiene un nivel de profundidad, esta funcionalidad es acumulable. Cuando se activa el modo profundidad en la bola se salta bloques, de esta forma si la bola blanca se 
+4. Internos: Estos bloques de color morado aportan 30 puntos siempre y cuando se destruyan con la bola en modo profundidad.
+5. Profundos: Estos bloques de color gris no aportan puntos y no se destruyen; cuando se golpean con la bola se obtiene un nivel de profundidad, esta funcionalidad es acumulable. Cuando se activa el modo profundidad en la bola se salta bloques, de esta forma si la bola blanca se 
 encuentra en profundidad 2 esta no destruye el primer, ni el segundo bloque que toca, si no el tercero. Estos bloques aparecen en lugares y cantidades aleatorias.
 
 ### Sorpresas
-Aunque se pueden considerar bloques los vamos a tratar y enunciar por aparte como una funcionalidad diferente. Estas se basan en:
+Aunque se pueden considerar bloques los vamos a tratar y enunciar por aparte como una funcionalidad diferente (aunque todos se ven de color rosado). Estas se basan en:
 1. Aumentar velocidad de la bola.
 2. Disminuir la velocidad de la bola.
 3. Aumentar el tamaño de la barra del jugador.
